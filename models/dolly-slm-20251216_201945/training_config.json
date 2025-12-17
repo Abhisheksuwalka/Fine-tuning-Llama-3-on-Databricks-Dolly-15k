@@ -1,0 +1,9 @@
+{
+    "model_name": "unsloth/llama-3-8b-Instruct-bnb-4bit",
+    "max_seq_length": 2048,
+    "lora_r": 16,
+    "lora_alpha": 16,
+    "training_epochs": 3,
+    "learning_rate": 0.0002,
+    "save_timestamp": "20251216_201945"
+}

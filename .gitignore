@@ -1,0 +1,260 @@
+# ================================
+# Project: Instruction-Tuned SLM
+# Author: Abhishek Suwalka
+# ================================
+
+# ============================
+# 1. MODEL FILES (Large Files)
+# ============================
+# Adapter weights (167MB each)
+*.safetensors
+adapter_model.safetensors
+
+# Tokenizer files (17MB each)
+tokenizer.json
+
+# Full model files
+*.bin
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+*.pb
+
+# Model directories
+models/*/adapter_model.safetensors
+models/*/tokenizer.json
+outputs/final_model/*.safetensors
+outputs/final_model/tokenizer.json
+
+# Merged models (if exported)
+**/merged/
+**/merged_model/
+
+# ============================
+# 2. DATASETS & DATA CACHE
+# ============================
+data/
+datasets/
+*.csv
+*.json.gz
+*.parquet
+*.arrow
+*.feather
+
+# Hugging Face cache
+.cache/
+**/__pycache__/
+.huggingface/
+
+# ============================
+# 3. TRAINING OUTPUTS
+# ============================
+# Checkpoints
+outputs/checkpoint-*/
+outputs/runs/
+checkpoints/
+checkpoint-*/
+
+# Logs
+*.log
+logs/
+wandb/
+runs/
+
+# Training artifacts
+training_args.bin
+trainer_state.json
+optimizer.pt
+scheduler.pt
+rng_state.pth
+
+# ============================
+# 4. PYTHON & JUPYTER
+# ============================
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+Untitled*.ipynb
+
+# IPython
+.ipython/
+
+# ============================
+# 5. VIRTUAL ENVIRONMENTS
+# ============================
+venv/
+env/
+ENV/
+.venv/
+.env/
+*.venv
+venv.bak/
+
+# Conda
+.conda/
+*.conda
+
+# ============================
+# 6. IDE & EDITORS
+# ============================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+# Commented out problematic escape sequences
+# \#*\#
+# .\#*
+
+# ============================
+# 7. OPERATING SYSTEM
+# ============================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================
+# 8. GOOGLE COLAB SPECIFIC
+# ============================
+# Drive mounts
+drive/
+content/drive/
+
+# Colab notebooks temp
+*.colab
+.config/
+
+# ============================
+# 9. CREDENTIALS & SECRETS
+# ============================
+*.env
+.env.local
+.env.*.local
+secrets.json
+credentials.json
+token.txt
+api_keys.txt
+
+# WandB
+wandb/
+.wandb/
+wandb-metadata.json
+
+# Hugging Face tokens
+hf_token.txt
+huggingface_token.txt
+
+# ============================
+# 10. TEMPORARY FILES
+# ============================
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.cache
+
+# Test outputs
+test_output/
+temp/
+tmp/
+
+# ============================
+# 11. DOCUMENTATION BUILD
+# ============================
+docs/_build/
+site/
+_site/
+.sass-cache/
+
+# ============================
+# 12. PROJECT SPECIFIC
+# ============================
+# Keep directory structure but ignore contents
+data/.gitkeep
+!data/.gitkeep
+
+# Evaluation results (too large)
+evaluation_results_*.json
+
+# Screenshots (if too large)
+# Uncomment if screenshots folder becomes too large
+# images/*.png
+# !images/README.md
+
+# ============================
+# 13. COMPRESSION & ARCHIVES
+# ============================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# ============================
+# EXCEPTIONS (Keep These Files)
+# ============================
+# Allow specific small config files
+!requirements.txt
+!README.md
+!.gitignore
+!.gitkeep
+
+# Allow training configs (small JSON files)
+!**/training_config.json
+!**/adapter_config.json
+!**/tokenizer_config.json
+!**/special_tokens_map.json
+
+# Allow images for documentation
+!images/wandb-graphs-*.png
+!images/*.jpg
+!images/*.jpeg
+
+# Allow notebook
+!notebooks/*.ipynb
+
+# ============================
+# END OF .gitignore
+# ============================
